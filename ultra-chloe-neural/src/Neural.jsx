@@ -164,7 +164,7 @@ const surpriseOptions = [
       speak(data); // Use the new speak function
     } catch (error) {
       console.error(error);
-      setError("Error getting response. Please try again.");
+      setError("Error getting response. Please try again.  ");
       setLoading(false);
       setIsResponding(false);
     } finally {
