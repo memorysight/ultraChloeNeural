@@ -219,7 +219,6 @@ const clear = () => {
       <VoiceToText />
 
 
-
       <p>Please ask a question:
         <button className="surprise" onClick={surprise} disabled={!chatHistory}>Surprise me</button>
         <button className="surprise" onClick={() => handleNewItem()}>Analyze</button>
